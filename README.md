@@ -36,6 +36,7 @@ I care most about the gap between a good demo and a system people can trust: eva
 
 *I write about AI agents in production, security, and LLM inference, always with the code and numbers behind it.*
 
+- [Harness Engineering: The Part of an AI Agent That Isn't the Model](https://medium.com/gitconnected/harness-engineering-the-part-of-an-ai-agent-that-isnt-the-model-d2ca64a3d2e9)
 - [Agents Write the Code. Who Builds the Factory?](https://medium.com/gitconnected/agents-write-the-code-who-builds-the-factory-6577c07191f4)
 - [Speculative Decoding, Disaggregation, and How to Pick the Right LLM Inference Optimizations](https://medium.com/gitconnected/speculative-decoding-disaggregation-and-how-to-pick-the-right-llm-inference-optimizations-081c110cd3d3)
 - [FlashAttention, Prefix Caching and Continuous Batching: How LLM Servers Keep the GPU Busy](https://medium.com/gitconnected/flashattention-prefix-caching-and-continuous-batching-how-llm-servers-keep-the-gpu-busy-3855fc1784f6)
