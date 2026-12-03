@@ -25,7 +25,7 @@ How tool failures (lost responses, transient errors, stale reads) and prompt-inj
 
 **Code (Vibe Coded):**
 - [faultline-agent](https://github.com/ankitgoelcmu/faultline-agent): the code, data and traces behind the paper
-- [tau2-faults](https://github.com/ankitgoelcmu/tau2-faults): a plug-in that adds tool faults to τ²-bench, with replay-exact grading
+- [tau2-faults](https://github.com/ankitgoelcmu/tau2-faults): a plug-in that adds tool faults to τ²-bench, with replay-exact grading ([PyPI](https://pypi.org/project/tau2-faults/): `pip install tau2-faults`)
 
 ### What I've Built
 
