@@ -23,7 +23,7 @@ How tool failures (lost responses, transient errors, stale reads) and prompt-inj
 - **Blocking a whole tool output is costly; removing only the bad passage is not.** Detectors that withheld a flagged output cut legitimate task completion under attack to 14–41%, with no observed security benefit. Redacting only the flagged passage kept completion at 100%.
 - **Defenses matter most for models that follow attacks.** Gemma 4 followed 38–61% of attacks with no defense. With an LLM-judge detector, no attack succeeded, and redaction kept tasks at 100% (withholding: 14%). Redaction weakens when the attack sits in the same paragraph as the customer's request (49%).
 
-**Code:**
+**Code (Vibe Coded):**
 - [faultline-agent](https://github.com/ankitgoelcmu/faultline-agent): the code, data and traces behind the paper
 - [tau2-faults](https://github.com/ankitgoelcmu/tau2-faults): a plug-in that adds tool faults to τ²-bench, with replay-exact grading
 
