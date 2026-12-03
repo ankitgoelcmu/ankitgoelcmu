@@ -11,6 +11,15 @@ I care most about the gap between a good demo and a system people can trust: eva
 - Memory for long-running agents: short-term vs. long-term, and semantic, episodic, and procedural memory for an on-call SRE agent
 - LLM inference: how serving optimizations like continuous batching, prefix caching, and speculative decoding actually behave on real workloads
 - Securing agents: prompt injection, least-privilege tools, and human approval that can't be bypassed
+- Agent reliability: what happens when tools fail mid-task, and whether security defenses still let the agent recover
+
+### Research
+
+**[Tool Contracts and Output Defenses Under Agent Faults: A Pre-Registered Replication and τ²-bench Extension](https://doi.org/10.20944/preprints202611.2064.v1)** (preprint, 2026).
+How tool failures (lost responses, transient errors, stale reads) and prompt-injection defenses change whether an agent finishes its task safely. Pre-registered on [OSF](https://osf.io/fe67v), with code and redacted traces public.
+
+- [faultline-agent](https://github.com/ankitgoelcmu/faultline-agent): the code, data and traces behind the paper
+- [tau2-faults](https://github.com/ankitgoelcmu/tau2-faults): a plug-in that adds tool faults to τ²-bench, with replay-exact grading
 
 ### What I've Built
 
