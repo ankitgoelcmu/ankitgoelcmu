@@ -18,6 +18,13 @@ I care most about the gap between a good demo and a system people can trust: eva
 **[Tool Contracts and Output Defenses Under Agent Faults: A Pre-Registered Replication and τ²-bench Extension](https://doi.org/10.20944/preprints202611.2064.v1)** (preprint, 2026).
 How tool failures (lost responses, transient errors, stale reads) and prompt-injection defenses change whether an agent finishes its task safely. Pre-registered on [OSF](https://osf.io/fe67v), with code and redacted traces public.
 
+**What I found:**
+- **Lost replies cause double writes, and the tool contract can prevent them.** In a simulated support store with 20% tool faults, letting the harness attach idempotency keys (so a retried write can't run twice) raised task success by 9–19 points over retries alone, across four models.
+- **The same fix did nothing measurable on τ²-bench.** The Claude models never repeated a write there, and the open-weight models rarely did. Whether a safeguard helps depends on the setup, so test it where you deploy.
+- **Blocking a whole tool output is costly; removing only the bad passage is not.** Detectors that withheld a flagged output cut legitimate task completion under attack to 14–41%, with no observed security benefit. Redacting only the flagged passage kept completion at 100%.
+- **Defenses matter most for models that follow attacks.** Gemma 4 followed 38–61% of attacks with no defense. With an LLM-judge detector, no attack succeeded, and redaction kept tasks at 100% (withholding: 14%). Redaction weakens when the attack sits in the same paragraph as the customer's request (49%).
+
+**Code:**
 - [faultline-agent](https://github.com/ankitgoelcmu/faultline-agent): the code, data and traces behind the paper
 - [tau2-faults](https://github.com/ankitgoelcmu/tau2-faults): a plug-in that adds tool faults to τ²-bench, with replay-exact grading
 
