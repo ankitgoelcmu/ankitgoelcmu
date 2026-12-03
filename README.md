@@ -20,7 +20,7 @@ How tool failures (lost responses, transient errors, stale reads) and prompt-inj
 
 **What I found:**
 - **Lost replies cause double writes, and the tool contract can prevent them.** In a simulated support store with 20% tool faults, letting the harness attach idempotency keys (so a retried write can't run twice) raised task success by 9–19 points over retries alone, across four models.
-- **The same fix did nothing measurable on τ²-bench.** The Claude models never repeated a write there, and the open-weight models rarely did. Whether a safeguard helps depends on the setup, so test it where you deploy.
+- **Idempotency keys only help when the agent retries blindly.** On τ²-bench, agents checked whether a write had gone through before trying again, so they almost never wrote twice (the Claude models never did), and the keys made no measurable difference. Whether a safeguard helps depends on whether the agent can look up what happened.
 - **Blocking a whole tool output is costly; removing only the bad passage is not.** Detectors that withheld a flagged output cut legitimate task completion under attack to 14–41%, with no observed security benefit. Redacting only the flagged passage kept completion at 100%.
 - **Defenses matter most for models that follow attacks.** Gemma 4 followed 38–61% of attacks with no defense. With an LLM-judge detector, no attack succeeded, and redaction kept tasks at 100% (withholding: 14%). Redaction weakens when the attack sits in the same paragraph as the customer's request (49%).
 
