@@ -51,6 +51,7 @@ How tool failures (lost responses, transient errors, stale reads) and prompt-inj
 
 *I write about AI agents in production, security, and LLM inference, always with the code and numbers behind it.*
 
+- [2026 Recap for Agentic AI: 6 Lessons from LangChain's State of Agent Engineering](https://medium.com/gitconnected/ai-agents-in-production-6-lessons-from-langchains-state-of-agent-engineering-2027-e0fc98466350)
 - [From Generative AI to Discovery AI: What the Mathocalypse Teaches Us](https://medium.com/gitconnected/from-generative-ai-to-discovery-ai-what-the-mathocalypse-teaches-us-fa515f1859f7)
 - [Context Engineering: Deciding What the Model Sees](https://medium.com/gitconnected/context-engineering-deciding-what-the-model-sees-c78fac412fc2)
 - [Harness Engineering: The Part of an AI Agent That Isn't the Model](https://medium.com/gitconnected/harness-engineering-the-part-of-an-ai-agent-that-isnt-the-model-d2ca64a3d2e9)
