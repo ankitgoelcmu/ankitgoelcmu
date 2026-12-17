@@ -45,12 +45,15 @@ How tool failures (lost responses, transient errors, stale reads) and prompt-inj
 - [Async subagents](https://github.com/ankitgoelcmu/agentic-ai/tree/main/examples/async_agent): the user changes their mind mid-task, and the agent switches course without making them wait (LangChain async subagents)
 - [vLLM inference lab](https://github.com/ankitgoelcmu/agentic-ai/tree/main/examples/vllm_inference_lab): four serving optimizations measured on one GPU. Prefix caching made the first token 9x faster for agent-style prompts
 
+**[applied-ai-system-design](https://github.com/ankitgoelcmu/applied-ai-system-design)**: a system design framework and five worked case studies for enterprise AI, for interview practice and real design reviews.
+
 **[DeepLearning](https://github.com/ankitgoelcmu/DeepLearning)**: my notebooks from learning deep learning from the ground up in PyTorch, including a GPT-2 style language model, a Vision Transformer replicated from the paper, and QLoRA fine-tuning of BERT for network threat detection.
 
 ### Some of My Recent Articles
 
 *I write about AI agents in production, security, and LLM inference, always with the code and numbers behind it.*
 
+- [How to Answer an AI System Design Interview Question](https://ankitgoelcmu.medium.com/how-to-answer-an-ai-system-design-interview-question-574fe4016e47)
 - [Securing AI Agents: Answering the CISO, From Discovery to Production](https://ankitgoelcmu.medium.com/securing-ai-agents-answering-the-ciso-from-discovery-to-production-689e862df868)
 - [How to Choose the Right LLM for Your AI Agent: An 8-Step Method](https://ankitgoelcmu.medium.com/how-to-choose-the-right-llm-for-your-ai-agent-an-8-step-method-bdd1a72622b6)
 - [Agentic AI Evaluation: 9 Benchmark Metrics That Actually Matter](https://medium.com/gitconnected/agentic-ai-evaluation-9-benchmark-metrics-that-actually-matter-d707c4e059b6)
