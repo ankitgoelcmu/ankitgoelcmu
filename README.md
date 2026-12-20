@@ -14,6 +14,9 @@ I care most about the gap between a good demo and a system people can trust: eva
 - Agent reliability: what happens when tools fail mid-task, and whether security defenses still let the agent recover
 
 ### Research
+I conduct independent research on AI agent reliability, security and evaluation, with a focus on how agents behave under operational failures, incomplete information and changing execution contexts.
+
+My research interests include AI agent reliability and safety; tool-use evaluation and fault recovery; context management and agent memory; prompt injection and security guardrails; reproducible machine learning evaluation; and cloud security and observability.
 
 **[Tool Contracts and Output Defenses Under Agent Faults: A Pre-Registered Replication and τ²-bench Extension](https://doi.org/10.20944/preprints202611.2064.v1)** (preprint, 2026).
 How tool failures (lost responses, transient errors, stale reads) and prompt-injection defenses change whether an agent finishes its task safely. Pre-registered on [OSF](https://osf.io/fe67v), with code and redacted traces public.
@@ -92,3 +95,5 @@ LangChain · LangGraph · MCP · PyTorch · Hugging Face · vLLM · MLflow · La
 I'm currently open to Solutions Architect, Technical Product Manager, Customer Engineer, and Forward Deployed Engineer roles in AI. I'm always happy to talk about agents, inference, or getting AI past the demo stage.
 
 [LinkedIn](https://www.linkedin.com/in/ankitgoe/) · [Medium](https://medium.com/@ankitgoelcmu) · ankitgoel.cmu@gmail.com
+
+**Research contact:** Ankit Goel · Independent Researcher · San Francisco, California, United States · Carnegie Mellon University alumnus · Research email: [ankitgoel@alumni.cmu.edu](mailto:ankitgoel@alumni.cmu.edu) · [ORCID](https://orcid.org/0009-0000-8939-8745)
