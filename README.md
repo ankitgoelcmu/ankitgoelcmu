@@ -18,7 +18,7 @@ I conduct independent research on AI agent reliability, security and evaluation,
 
 My research interests include AI agent reliability and safety; tool-use evaluation and fault recovery; context management and agent memory; prompt injection and security guardrails; reproducible machine learning evaluation; and cloud security and observability.
 
-**[Tool Contracts and Output Defenses Under Agent Faults: A Pre-Registered Replication and τ²-bench Extension](https://doi.org/10.20944/preprints202611.2064.v1)** (preprint, 2026).
+**[Tool Contracts and Output Defenses Under Agent Faults: A Pre-Registered Replication and τ²-bench Extension](https://doi.org/10.20944/preprints202611.2064.v1)** (preprint, 2026) · [Preprints.org](https://doi.org/10.20944/preprints202611.2064.v1) · [alphaXiv](https://www.alphaxiv.org/abs/2612.agent-faults-tool-contracts-output-defenses).
 How tool failures (lost responses, transient errors, stale reads) and prompt-injection defenses change whether an agent finishes its task safely. Pre-registered on [OSF](https://osf.io/fe67v), with code and redacted traces public.
 
 **What I found:**
